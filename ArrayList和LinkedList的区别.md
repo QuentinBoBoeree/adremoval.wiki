@@ -1,0 +1,1 @@
+> reference:[ArrayList和LinkedList的区别](http://pengcqu.iteye.com/blog/502676)
